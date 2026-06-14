@@ -1,0 +1,28 @@
+# --- Core Deep Learning & Computer Vision ---
+torch
+torchvision
+torchaudio
+scikit-learn
+
+# --- Aerial Image Sensing & Geospatial Processing ---
+rasterio
+geopandas
+shapely
+folium
+
+# --- Data Manipulation & Visualization ---
+numpy
+pandas
+matplotlib
+
+# --- IDE Support & Web App Deployment ---
+jupyterlab
+streamlit
+datasets
+# --- Advanced Object Detection ---
+ultralytics       # Handles YOLOv8/YOLOv11 for fast object counting
+opencv-python     # Image manipulation, drawing bounding boxes, and crop functions
+
+# --- Advanced Geospatial Queries (If not already added) ---
+fiona             # For reading/writing vector files (Shapefiles, GeoJSON)
+pyproj            # For precise coordinate transformations and area calculations
